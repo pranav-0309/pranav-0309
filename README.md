@@ -1,5 +1,5 @@
 ## 👋 Hello, I'm Pranav Krishnakumar. Welcome to my profile!
-I am an enthusiastic Undergraduate Computer Science student at the University of Birmingham Dubai, with a strong passion for Data Science & AI. I am actively looking for roles of an AI Engineer, Machine Learning Engineer or a Data Scientist.
+I'm an AI Software Engineer at Nathan Digital in Dubai, building LLM agents, agentic RAG pipelines and AI product features end-to-end for client and internal systems. I hold a BSc in Computer Science from the University of Birmingham Dubai.
 
 ## 🚀 Skills and Technologies
 - **Programming Languages**: Python, Java, C
@@ -11,10 +11,12 @@ I am an enthusiastic Undergraduate Computer Science student at the University of
 - **Soft Skills**: Problem Solving, Critical Thinking, Leadership, Time Management
 
 ## 💼 Career Aspirations
-I am excited to leverage my knowledge and skills in Generative AI & Data Science to contribute to innovative projects and make data-driven decisions. I am particularly interested in:
-- **AI Engineer** roles to develop unique solutions to solve business problems using LLMs.
-- **Computer Vision/Deep Learning** roles to utilize neural networks to create innovative solutions.
-- **Machine Learning Engineer** roles to help businesses develop and deploy predictive machine learning models.
+I currently work as an AI Software Engineer at Nathan Digital, shipping production AI systems — multi-agent LLM pipelines, agentic RAG and AI-powered product features used by SMEs and large corporations. I'm focused on growing in:
+- **AI Engineering** — designing agentic systems and LLM pipelines that solve real business problems, not just demos.
+- **Computer Vision/Deep Learning** — using neural networks to turn models into features people actually use.
+- **Machine Learning Engineering** — deploying, monitoring and maintaining ML in production at scale.
+
+I'm always open to conversations about AI in production, collaborations, or simply sharing what I've learned.
 
 ## 📂 Projects
 I have worked on several projects that showcase the skills and technologies I have learned throughtout my journey in AI and Data Science.
