@@ -2,12 +2,13 @@
 I'm an AI Software Engineer at Nathan Digital in Dubai, building LLM agents, agentic RAG pipelines and AI product features end-to-end for client and internal systems. I hold a BSc in Computer Science from the University of Birmingham Dubai.
 
 ## 🚀 Skills and Technologies
-- **Programming Languages**: Python, Java, C
-- **Web Development**: HTML, CSS, TypeScript, Streamlit
-- **Databases**: MySQL, PostgreSQL
-- **Vector Databases**: Astra DB, Chroma DB, Qdrant, FAISS
-- **Python Libraries for Data Science**: NumPy, Pandas, Scikit-learn, SciPy, Matplotlib, Seaborn, PyTorch, Langchain
-- **AI SDKs in Python**: LangChain, LangFlow, AutoGen, LlamaIndex, Smolagents
+- **Languages**: Python, TypeScript, SQL, Java
+- **Web & App**: Vue 3, Nuxt 4, Next.js, React, Tailwind CSS, FastAPI, Streamlit
+- **AI & LLMs**: OpenAI SDK, LangChain, LlamaIndex, AutoGen, Crew AI, Agentic RAG, Prompt Engineering, Local LLM Deployment
+- **ML & DL**: PyTorch, TensorFlow, Keras, Scikit-learn, NumPy, Pandas, Matplotlib, Seaborn
+- **Vector Databases**: Qdrant, Chroma DB, FAISS
+- **Databases**: PostgreSQL, MySQL, MongoDB, Supabase
+- **Tools**: Git, WhatsApp Business API, Tavily
 - **Soft Skills**: Problem Solving, Critical Thinking, Leadership, Time Management
 
 ## 💼 Career Aspirations
